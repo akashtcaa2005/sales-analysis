@@ -105,7 +105,7 @@ plt.grid(True, alpha=0.3)
 plt.xticks(rotation=45)
 plt.tight_layout()
 
-# 5. Save everything
+# 5. Save everything  that
 if not os.path.exists('data'):
     os.makedirs('data')
 
@@ -114,3 +114,6 @@ df.to_csv('data/paris_weather.csv', index=False)
 
 print(f"Average temperature: {df['avg_temp'].mean():.1f}°C")
 print("Files saved in 'data' folder")
+
+
+# data tha are 
